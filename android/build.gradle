@@ -1,0 +1,26 @@
+subprojects { p ->
+    if (p.name == "fluttertoast") {
+        p.pluginManager.withPlugin("com.android.library") {
+            p.androidComponents.finalizeDsl { dsl -> dsl.compileSdk = 36 }
+        }
+    }
+}
+allprojects {
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+
+rootProject.buildDir = '../build'
+subprojects {
+    project.buildDir = "${rootProject.buildDir}/${project.name}"
+}
+subprojects {
+    project.evaluationDependsOn(':app')
+}
+
+tasks.register("clean", Delete) {
+    delete rootProject.buildDir
+}
+

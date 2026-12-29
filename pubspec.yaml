@@ -1,0 +1,69 @@
+name: capital_guide
+description: A monthly savings planner for Indian households.
+publish_to: none
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.6.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # AI
+  google_generative_ai: ^0.4.3
+
+
+  sizer: ^2.0.15
+  flutter_svg: ^2.0.9
+  google_fonts: ^6.1.0
+  shared_preferences: ^2.2.2
+  web: ^1.1.1
+
+
+  cached_network_image: ^3.3.1
+  connectivity_plus: ^6.1.4
+  dio: ^5.8.0
+  fluttertoast: ^8.2.4
+  fl_chart: ^0.65.0
+  flutter_slidable: ^4.0.3
+  google_sign_in: ^7.1.1
+  intl: ^0.20.2
+  marquee: ^2.3.0
+  path_provider: ^2.1.5
+  supabase_flutter: ^2.9.0
+  universal_html: ^2.2.4
+
+  cryptography: ^2.7.0
+  url_launcher: ^6.3.0
+dev_dependencies:
+  integration_test:
+    sdk: flutter
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/
+    - assets/images/
+
+
+  # - DO NOT ADD NEW ASSET DIRECTORIES (assets/svg/, assets/icons/, etc.)
+  # - ONLY USE FILES FROM LISTED DIRECTORIES (assets/, assets/images/)
+
+
+  # - PROJECT USES GOOGLE FONTS; DO NOT ADD LOCAL FONT FILES OR FONT SECTIONS
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: assets/images/app_icon.png
+  adaptive_icon_background: "#FFFFFF"
+  adaptive_icon_foreground: assets/images/app_icon.png
+  min_sdk_android: 21
+
